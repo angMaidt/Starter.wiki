@@ -8,7 +8,7 @@
   * I expect the recipe to include the following info:
     * The title of the recipe.
     * A picture or two of the final product.
-    * The name of the person who posted it.
+    * The name of the person who posted it, with a link to their profile page.
     * When it was posted/updated.
     * The average rating it has received.
     * A button under the image to skip to the recipe itself.
