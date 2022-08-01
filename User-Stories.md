@@ -18,6 +18,7 @@
       * Proofing time.
       * Baking time.
       * Total time.
+      * Baking temperature.
       * Total yield/how many loaves it should make.
       * The hydration % of the dough.
     * The list of ingredients clearly listed, including the amounts needed.
