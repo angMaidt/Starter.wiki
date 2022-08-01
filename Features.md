@@ -7,9 +7,10 @@ Starter is a website for sourdough-lovers to share their own recipes and leave f
 * Users can't use certain features without logging in (such as posting their own recipes and leaving comments)
 * After logging in, a user is directed to the homepage 
   * Their homepage contains:
-    * Links to recently posted and featured recipes
-    * Links to useful kitchen equipment
-    * Link to view their own profile
+    * Links to recently posted and featured recipes.
+    * Links to useful kitchen equipment.
+    * Link to a page about getting started with sourdough.
+    * Link to view their own profile.
 
 ### 2. Hosting on Heroku
 
