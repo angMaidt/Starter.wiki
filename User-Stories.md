@@ -6,7 +6,7 @@
 ## Recipes
 * As a logged-in or logged-out user, I expect to be able to look through recipes and easily find the ingredients and instructions.
   * I expect the recipe to include the following info:
-    * The title of the recipe
+    * The title of the recipe.
     * A picture or two of the final product.
     * The name of the person who posted it.
     * When it was posted/updated.
