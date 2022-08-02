@@ -12,9 +12,7 @@ Starter is a website for sourdough-lovers to share their own recipes and leave f
     * Link to a page about getting started with sourdough.
     * Link to view their own profile.
 
-### 2. Hosting on Heroku
-
-### 3. Recipes
+### 2. Recipes
 * All users can:
   * View recipes on the site
 * A logged-in user can:
@@ -22,7 +20,7 @@ Starter is a website for sourdough-lovers to share their own recipes and leave f
   * Edit their recipes
   * Delete their recipes and all associated comments
 
-### 4. Comments
+### 3. Comments
 * All users can:
   * View comments
 * A logged-in user can:
