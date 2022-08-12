@@ -1,7 +1,7 @@
 # MVP Feature List
 Starter is a website for sourdough-lovers to share their own recipes and leave feedback on other user recipes.
 
-### 1. New account creation, log in, log out, and guest/demo login
+### 1. Users
 * Users can sign up, login, and logout
 * Users can easily view the full site through a guest/demo user login
 * Users can't use certain features without logging in (such as posting their own recipes and leaving comments)
