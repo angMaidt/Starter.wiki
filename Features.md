@@ -28,6 +28,7 @@ Starter is a website for sourdough-lovers to share their own recipes and leave f
   * Edit their comments
   * Delete their comments
 
+
 # Bonus Features
 ### 1. AWS Image Upload
 * Logged in users can attach their own image files to their recipes
@@ -36,8 +37,7 @@ Starter is a website for sourdough-lovers to share their own recipes and leave f
 ### 2. Search Bar
 * All users can search through recipes to find the one that suits their needs
 
-### 3.  Likes
-* Logged in users can like and save recipes
+
 
 ### 4. Followers
 * Logged in users can follow other users and easily find their recipes
