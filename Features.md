@@ -30,7 +30,7 @@ Starter is a website for sourdough-lovers to share their own recipes and leave f
 
 ### 4. Instructions
 * All users can:
-  * View instructions on the recipe page
+  * View instructions on a recipe page
 * A logged-in user can:
   * Add as many instructions as they would like to a recipe
   * Edit their recipe instructions
